@@ -93,5 +93,4 @@ vercel_app.py
 
 # Artifacts
 artifacts/
-config.bat
 node_modules
