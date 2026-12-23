@@ -21,6 +21,8 @@ django.setup()
 from chat.routing import urlpatterns as chat_urlpatterns
 from chat.middleware import ApiTokenAuthMiddleware
 
+import utils.transport
+import utils.session
 # Initialize ASGI application
 application = ProtocolTypeRouter({
     "http": get_asgi_application(),
