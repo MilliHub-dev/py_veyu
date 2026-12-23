@@ -21,6 +21,8 @@ from channels.routing import (
 )
 from channels.security.websocket import AllowedHostsOriginValidator
 from chat.middleware import (
+import utils.transport
+import utils.session
     ApiTokenAuthMiddleware,
 )
 
